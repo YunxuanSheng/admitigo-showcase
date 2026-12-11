@@ -4,6 +4,14 @@
 
 [Visit the product](https://www.admitigo.com/) · [About the builder](https://github.com/YunxuanSheng)
 
+## Screenshots and walkthrough
+
+[**View the guided visual demo →**](DEMO.md)
+
+![Product interface](assets/admitigo-home.jpg)
+
+*Captured December 11, 2026. See the walkthrough for scope and context.*
+
 ## Published Chrome extension
 
 [Install Admitigo Application Assistant](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
@@ -55,7 +63,7 @@ The private application uses TypeScript, React, Next.js, Prisma, and PostgreSQL.
 
 The live product is linked above. This case study was prepared from the private repository and project records in December 2026. It describes implemented product areas, not a claim that every workflow has been independently audited. No user-count, revenue, admissions-outcome, or performance claims are made here.
 
-The Chrome Web Store listing and existing product artwork provide public product evidence. A fresh walkthrough using fictional application data is still planned. No account credentials or private application documents are supplied in this repository.
+The Chrome Web Store listing and existing product artwork provide public product evidence. A visual walkthrough of the public product pages is available below. A real form-filling demonstration with fictional applicant data remains future work. No account credentials or private application documents are supplied in this repository.
 
 ## Contact
 
