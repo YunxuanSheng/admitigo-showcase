@@ -1,8 +1,18 @@
 # Admitigo
 
-**AI-assisted study-abroad application workspace · Product case study**
+**Application form assistant and study-abroad workspace · Product case study**
 
 [Visit the product](https://www.admitigo.com/) · [About the builder](https://github.com/YunxuanSheng)
+
+## Published Chrome extension
+
+[Install Admitigo Application Assistant](https://chromewebstore.google.com/detail/admitigo-application-assi/dpbgghbehofagmncaclgaboebdcogioj)
+
+The extension scans application-page fields, suggests matching profile information, and lets the applicant review and fill selected values. Submission remains with the applicant. The connected workspace keeps reusable profile details, essays, schools, and deadlines together.
+
+![Admitigo extension overview](https://www.admitigo.com/extension-showcase/en/hero-overview.png)
+
+*Existing product promotional artwork; interface details may differ from the current release. Platform logos in the artwork do not imply endorsement or verified compatibility with every application flow.*
 
 ## The problem
 
@@ -45,7 +55,7 @@ The private application uses TypeScript, React, Next.js, Prisma, and PostgreSQL.
 
 The live product is linked above. This case study was prepared from the private repository and project records in December 2026. It describes implemented product areas, not a claim that every workflow has been independently audited. No user-count, revenue, admissions-outcome, or performance claims are made here.
 
-A short walkthrough using fictional application data and product screenshots is planned. No account credentials or private application documents are supplied in this repository.
+The Chrome Web Store listing and existing product artwork provide public product evidence. A fresh walkthrough using fictional application data is still planned. No account credentials or private application documents are supplied in this repository.
 
 ## Contact
 
